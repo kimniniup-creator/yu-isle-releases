@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "applicationId": "group.kim.yuisle",
-  "versionCode": 95,
-  "versionName": "1.0.94",
-  "tag": "v1.0.94",
-  "sourceCommit": "97e3555dfd8568d7eba59d77b6f800b80336e004",
-  "publishedAt": "2026-11-28T11:07:59.005Z",
-  "releasePage": "https://github.com/kimniniup-creator/yu-isle-releases/releases/tag/v1.0.94",
+  "versionCode": 96,
+  "versionName": "1.0.95",
+  "tag": "v1.0.95",
+  "sourceCommit": "97a535e641d503641f479a9db43465715d540155",
+  "publishedAt": "2026-11-30T01:15:38.637Z",
+  "releasePage": "https://github.com/kimniniup-creator/yu-isle-releases/releases/tag/v1.0.95",
   "apk": {
-    "fileName": "yu-isle-v1.0.94-release.apk",
-    "size": 37897090,
-    "sha256": "e82f7bb9ff9bdfd411ef13427d18847a5026c21d909597bdda0666720fe80533",
-    "downloadUrl": "https://github.com/kimniniup-creator/yu-isle-releases/releases/download/v1.0.94/yu-isle-v1.0.94-release.apk"
+    "fileName": "yu-isle-v1.0.95-release.apk",
+    "size": 37897122,
+    "sha256": "9614e407aea26265aaa9059c5bad190b8359e2c1b86b092740c7f090084db6df",
+    "downloadUrl": "https://github.com/kimniniup-creator/yu-isle-releases/releases/download/v1.0.95/yu-isle-v1.0.95-release.apk"
   }
 }
